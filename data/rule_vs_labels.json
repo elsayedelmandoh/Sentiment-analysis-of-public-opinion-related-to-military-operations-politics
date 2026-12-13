@@ -1,0 +1,55 @@
+{
+  "sample": 60,
+  "hand_positives": 12,
+  "rule_positives": 22,
+  "tp": 12,
+  "fp": 10,
+  "fn": 0,
+  "tn": 38,
+  "precision": 0.545,
+  "recall": 1.0,
+  "f1": 0.706,
+  "accuracy": 0.833,
+  "disagreements": [
+    {
+      "title": "Massive explosion rips through Serbian sky early Saturday morning",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Rallies for and against Israel's new government sweep Tel Aviv",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+      "why": "rule says military, hand says politics"
+    },
+    {
+      "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+      "why": "rule says military, hand says politics"
+    }
+  ]
+}

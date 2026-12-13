@@ -1,0 +1,2591 @@
+{
+  "feeds": 8,
+  "collected": 234,
+  "kept": 126,
+  "category_1": 55,
+  "category_0": 71,
+  "feed_errors": [],
+  "items": [
+    {
+      "source": "Al Jazeera",
+      "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+      "summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+      "published": "Sun, 13 Dec 2026 14:13:37 +0000",
+      "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "campaign"
+      ],
+      "sentiment": {
+        "compound": -0.727,
+        "pos": 0.0,
+        "neu": 0.797,
+        "neg": 0.203,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Why Japan’s male-only royal succession rules are sparking protests",
+      "summary": "A new law keeps Japan's throne male-only and rules out the emperor's only child.",
+      "published": "Sun, 13 Dec 2026 14:12:06 +0000",
+      "link": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "protest",
+        "protests"
+      ],
+      "sentiment": {
+        "compound": -0.026,
+        "pos": 0.073,
+        "neu": 0.85,
+        "neg": 0.077,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+      "summary": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+      "published": "Sun, 13 Dec 2026 13:54:56 +0000",
+      "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+      "category": 1,
+      "military_terms": [
+        "drone"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.784,
+        "pos": 0.0,
+        "neu": 0.78,
+        "neg": 0.22,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Malcolm X: Justice by any means",
+      "summary": "From a troubled youth to an influential leader whose life and assassination reshaped Black politics in the US.",
+      "published": "Sun, 13 Dec 2026 13:33:45 +0000",
+      "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": -0.153,
+        "pos": 0.19,
+        "neu": 0.602,
+        "neg": 0.208,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
+      "summary": "Hezbollah is worried the referral of the case is 'existential', analysts say.",
+      "published": "Sun, 13 Dec 2026 13:04:15 +0000",
+      "link": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "protest",
+        "protests"
+      ],
+      "sentiment": {
+        "compound": -0.802,
+        "pos": 0.0,
+        "neu": 0.699,
+        "neg": 0.301,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "How war is reshaping business, trade and the economy in Sudan",
+      "summary": "Companies in Sudan are struggling to do business in a country divided by war.",
+      "published": "Sun, 13 Dec 2026 12:37:55 +0000",
+      "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.891,
+        "pos": 0.0,
+        "neu": 0.675,
+        "neg": 0.325,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Nigerian presidential candidate survives assassination attempt, party says",
+      "summary": "Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.",
+      "published": "Sun, 13 Dec 2026 12:12:04 +0000",
+      "link": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "president",
+        "party"
+      ],
+      "sentiment": {
+        "compound": -0.226,
+        "pos": 0.143,
+        "neu": 0.717,
+        "neg": 0.14,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Trump sets a ‘back to basics’ approach for G20 summit",
+      "summary": "Some experts say the summit will be inconsequential because of the 'splintering of the world' by Trump's policies.",
+      "published": "Sun, 13 Dec 2026 10:23:45 +0000",
+      "link": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "summit"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "published": "Sun, 13 Dec 2026 00:13:23 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "protest"
+      ],
+      "sentiment": {
+        "compound": 0.296,
+        "pos": 0.175,
+        "neu": 0.672,
+        "neg": 0.153,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+      "published": "Sun, 13 Dec 2026 11:33:40 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "elections",
+        "vote"
+      ],
+      "sentiment": {
+        "compound": -0.102,
+        "pos": 0.123,
+        "neu": 0.71,
+        "neg": 0.168,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "published": "Sun, 13 Dec 2026 02:25:54 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "category": 1,
+      "military_terms": [
+        "drone",
+        "drones"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.077,
+        "pos": 0.084,
+        "neu": 0.841,
+        "neg": 0.074,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "published": "Sat, 12 Dec 2026 19:03:04 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": -0.836,
+        "pos": 0.0,
+        "neu": 0.669,
+        "neg": 0.331,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "published": "Sat, 12 Dec 2026 13:56:31 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president",
+        "government",
+        "referendum"
+      ],
+      "sentiment": {
+        "compound": -0.557,
+        "pos": 0.0,
+        "neu": 0.854,
+        "neg": 0.146,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "published": "Sat, 12 Dec 2026 12:44:39 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "category": 1,
+      "military_terms": [
+        "air strike"
+      ],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": -0.691,
+        "pos": 0.149,
+        "neu": 0.554,
+        "neg": 0.297,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "published": "Sat, 12 Dec 2026 06:02:14 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "category": 1,
+      "military_terms": [
+        "ceasefire"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.202,
+        "pos": 0.081,
+        "neu": 0.813,
+        "neg": 0.105,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "published": "Sat, 12 Dec 2026 18:35:31 GMT",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president",
+        "government",
+        "senate"
+      ],
+      "sentiment": {
+        "compound": -0.44,
+        "pos": 0.0,
+        "neu": 0.855,
+        "neg": 0.145,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "published": "Fri, 11 Dec 2026 23:09:01 GMT",
+      "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.052,
+        "pos": 0.034,
+        "neu": 0.928,
+        "neg": 0.039,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "published": "Fri, 11 Dec 2026 16:43:48 GMT",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.961,
+        "pos": 0.0,
+        "neu": 0.556,
+        "neg": 0.444,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "BBC World",
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "published": "Thu, 10 Dec 2026 22:12:55 GMT",
+      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+      "summary": "Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.",
+      "published": "Sun, 13 Dec 2026 14:21:35 +0000",
+      "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "government",
+        "protest",
+        "protests"
+      ],
+      "sentiment": {
+        "compound": -0.421,
+        "pos": 0.043,
+        "neu": 0.844,
+        "neg": 0.113,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
+      "published": "Sun, 13 Dec 2026 12:24:11 +0000",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "coup"
+      ],
+      "sentiment": {
+        "compound": -0.572,
+        "pos": 0.043,
+        "neu": 0.827,
+        "neg": 0.13,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Canada and India Reach Sweeping Trade Deal",
+      "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+      "published": "Sat, 12 Dec 2026 23:22:38 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.511,
+        "pos": 0.137,
+        "neu": 0.863,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+      "summary": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
+      "published": "Sun, 13 Dec 2026 10:01:04 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "government",
+        "protest"
+      ],
+      "sentiment": {
+        "compound": 0.557,
+        "pos": 0.135,
+        "neu": 0.817,
+        "neg": 0.048,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "published": "Sat, 12 Dec 2026 22:40:27 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "government"
+      ],
+      "sentiment": {
+        "compound": 0.883,
+        "pos": 0.227,
+        "neu": 0.773,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "published": "Sat, 12 Dec 2026 15:46:35 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "government",
+        "political"
+      ],
+      "sentiment": {
+        "compound": 0.572,
+        "pos": 0.148,
+        "neu": 0.764,
+        "neg": 0.088,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+      "summary": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
+      "published": "Sun, 13 Dec 2026 11:03:41 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.612,
+        "pos": 0.0,
+        "neu": 0.885,
+        "neg": 0.115,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+      "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+      "published": "Sat, 12 Dec 2026 05:01:17 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "president"
+      ],
+      "sentiment": {
+        "compound": -0.026,
+        "pos": 0.068,
+        "neu": 0.862,
+        "neg": 0.07,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "summary": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
+      "published": "Sun, 13 Dec 2026 10:01:00 +0000",
+      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "summit"
+      ],
+      "sentiment": {
+        "compound": -0.772,
+        "pos": 0.0,
+        "neu": 0.854,
+        "neg": 0.146,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+      "summary": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+      "published": "Sat, 12 Dec 2026 18:38:47 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+      "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+      "published": "Sat, 12 Dec 2026 17:38:54 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "government",
+        "political"
+      ],
+      "sentiment": {
+        "compound": -0.778,
+        "pos": 0.064,
+        "neu": 0.636,
+        "neg": 0.3,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+      "summary": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
+      "published": "Sat, 12 Dec 2026 15:32:22 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "defense minister"
+      ],
+      "sentiment": {
+        "compound": -0.272,
+        "pos": 0.062,
+        "neu": 0.829,
+        "neg": 0.109,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+      "summary": "The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.",
+      "published": "Sat, 12 Dec 2026 14:18:43 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "government"
+      ],
+      "sentiment": {
+        "compound": -0.153,
+        "pos": 0.039,
+        "neu": 0.904,
+        "neg": 0.057,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+      "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+      "published": "Sat, 12 Dec 2026 16:03:04 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "category": 1,
+      "military_terms": [
+        "strike on"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.883,
+        "pos": 0.08,
+        "neu": 0.607,
+        "neg": 0.313,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Party Favor",
+      "summary": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
+      "published": "Sat, 12 Dec 2026 11:19:25 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "party"
+      ],
+      "sentiment": {
+        "compound": 0.9,
+        "pos": 0.482,
+        "neu": 0.461,
+        "neg": 0.057,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Canada’s National Security Shifts to Meet a Brave New World",
+      "summary": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
+      "published": "Sat, 12 Dec 2026 11:00:10 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+      "category": 1,
+      "military_terms": [
+        "military",
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.557,
+        "pos": 0.161,
+        "neu": 0.778,
+        "neg": 0.061,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+      "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+      "published": "Sat, 12 Dec 2026 22:37:02 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.026,
+        "pos": 0.029,
+        "neu": 0.971,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "summary": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+      "published": "Sat, 12 Dec 2026 10:01:33 +0000",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
+      "category": 1,
+      "military_terms": [
+        "drone",
+        "drones"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.66,
+        "pos": 0.0,
+        "neu": 0.866,
+        "neg": 0.134,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
+      "summary": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
+      "published": "Sat, 12 Dec 2026 02:13:21 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Here’s How the United States Is Ruling Venezuela",
+      "summary": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
+      "published": "Fri, 11 Dec 2026 23:54:12 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": 0.421,
+        "pos": 0.076,
+        "neu": 0.924,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+      "published": "Fri, 11 Dec 2026 21:05:26 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": -0.459,
+        "pos": 0.153,
+        "neu": 0.656,
+        "neg": 0.191,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+      "published": "Fri, 11 Dec 2026 18:38:08 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+      "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+      "published": "Fri, 11 Dec 2026 20:48:57 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.318,
+        "pos": 0.071,
+        "neu": 0.929,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+      "summary": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
+      "published": "Fri, 11 Dec 2026 10:34:23 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government",
+        "cabinet"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+      "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
+      "published": "Fri, 11 Dec 2026 19:06:06 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [
+        "minister",
+        "government",
+        "defense minister"
+      ],
+      "sentiment": {
+        "compound": -0.318,
+        "pos": 0.095,
+        "neu": 0.802,
+        "neg": 0.103,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "summary": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
+      "published": "Fri, 11 Dec 2026 10:14:19 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+      "category": 1,
+      "military_terms": [
+        "army",
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.477,
+        "pos": 0.042,
+        "neu": 0.84,
+        "neg": 0.119,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+      "summary": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
+      "published": "Fri, 11 Dec 2026 15:51:10 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.296,
+        "pos": 0.0,
+        "neu": 0.944,
+        "neg": 0.056,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+      "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+      "published": "Fri, 11 Dec 2026 07:48:07 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": 0.765,
+        "pos": 0.234,
+        "neu": 0.665,
+        "neg": 0.101,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+      "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+      "published": "Fri, 11 Dec 2026 20:26:30 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.052,
+        "pos": 0.084,
+        "neu": 0.838,
+        "neg": 0.078,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+      "summary": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
+      "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
+      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "policy",
+        "coalition"
+      ],
+      "sentiment": {
+        "compound": -0.527,
+        "pos": 0.0,
+        "neu": 0.872,
+        "neg": 0.128,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
+      "summary": "",
+      "published": "Fri, 11 Dec 2026 02:04:09 +0000",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government",
+        "congress"
+      ],
+      "sentiment": {
+        "compound": 0.637,
+        "pos": 0.342,
+        "neu": 0.658,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+      "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
+      "published": "Fri, 11 Dec 2026 18:39:47 +0000",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government"
+      ],
+      "sentiment": {
+        "compound": 0.361,
+        "pos": 0.159,
+        "neu": 0.754,
+        "neg": 0.087,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "New York Times World",
+      "title": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
+      "summary": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
+      "published": "Thu, 10 Dec 2026 23:00:05 +0000",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "elections",
+        "minister",
+        "government",
+        "coalition"
+      ],
+      "sentiment": {
+        "compound": 0.14,
+        "pos": 0.062,
+        "neu": 0.886,
+        "neg": 0.051,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "NPR World",
+      "title": "Protest against Israel's new government leads to arrests",
+      "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+      "published": "Sun, 13 Dec 2026 06:52:27 -0500",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government",
+        "protest"
+      ],
+      "sentiment": {
+        "compound": -0.818,
+        "pos": 0.071,
+        "neu": 0.641,
+        "neg": 0.288,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "NPR World",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "published": "Sun, 13 Dec 2026 04:07:25 -0500",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "protest",
+        "protests"
+      ],
+      "sentiment": {
+        "compound": 0.586,
+        "pos": 0.17,
+        "neu": 0.796,
+        "neg": 0.034,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "NPR World",
+      "title": "Massive explosion rips through Serbian sky early Saturday morning",
+      "summary": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+      "published": "Sat, 12 Dec 2026 18:15:10 -0500",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+      "category": 1,
+      "military_terms": [
+        "weapon"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.296,
+        "pos": 0.0,
+        "neu": 0.936,
+        "neg": 0.064,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "NPR World",
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+      "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+      "published": "Sat, 12 Dec 2026 17:35:46 -0500",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+      "category": 1,
+      "military_terms": [
+        "missile",
+        "drone",
+        "drone strike"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.942,
+        "pos": 0.0,
+        "neu": 0.686,
+        "neg": 0.314,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "NPR World",
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "published": "Sat, 12 Dec 2026 09:05:15 -0500",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "referendum",
+        "constitution"
+      ],
+      "sentiment": {
+        "compound": 0.527,
+        "pos": 0.086,
+        "neu": 0.914,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "🔴 Watch live: French presidential hopeful Lisnard kicks off first major campaign rally",
+      "summary": "",
+      "published": "Sun, 13 Dec 2026 14:46:39 GMT",
+      "link": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president",
+        "campaign"
+      ],
+      "sentiment": {
+        "compound": 0.511,
+        "pos": 0.202,
+        "neu": 0.798,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Israel to probe October 7 failures",
+      "summary": "Israeli Prime Minister Gadi Eisenkot says his new government will launch an inquiry into the security failures that led to the Hamas attacks of October 7. He plans to put the proposal to a vote at Monday’s cabinet meeting. His coalition partners had pledged to establish a state commission of inquiry within two weeks of Thursday’s swearing-in, following former Prime Minister Benjamin Netanyahu’s refusal to do so and his push for an alternative investigation criticised as politicised. An independent inquiry has been a key demand of hostage families since the attacks and enjoys widespread public ",
+      "published": "Sun, 13 Dec 2026 13:46:15 GMT",
+      "link": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+      "category": 1,
+      "military_terms": [
+        "hostage"
+      ],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "government",
+        "vote",
+        "coalition",
+        "cabinet"
+      ],
+      "sentiment": {
+        "compound": -0.856,
+        "pos": 0.05,
+        "neu": 0.81,
+        "neg": 0.14,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "How important is the overseas electorate for French race?",
+      "summary": "French President Emmanuel Macron is continuing his three-day tour of France’s overseas Caribbean territories, which political opponents have dubbed an “apology tour”. He is heading to Saint Martin this Sunday, after visiting Martinique on Friday, where he acknowledged that he had failed to address the region’s problems during his two terms in office. France’s overseas territories are now emerging as a key issue in the run-up to the 2027 presidential election, with far-left candidate Jean-Luc Mélenchon also visiting the French Caribbean this weekend, while far-right leader Marine Le Pen is tour",
+      "published": "Sun, 13 Dec 2026 13:45:08 GMT",
+      "link": "https://www.france24.com/en/how-important-is-the-overseas-electorate-for-french-race",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "president",
+        "political"
+      ],
+      "sentiment": {
+        "compound": -0.637,
+        "pos": 0.017,
+        "neu": 0.926,
+        "neg": 0.057,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Serbia: Death toll from factory blast rises to 13",
+      "summary": "Three days of national mourning begin in Serbia this Sunday following massive explosions at an explosives factory near Belgrade, which have killed more than a dozen people and injured nearly 1,800. Two more bodies were recovered from the rubble this morning, as rescue operations continue and authorities warn of the risk of further detonations. A state of emergency remains in place, with thousands evacuated from the residential area surrounding the factory. Some residents have returned to assess the damage, but have been warned that it is still unsafe to go back. The cause of the blasts remains",
+      "published": "Sun, 13 Dec 2026 13:43:09 GMT",
+      "link": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.876,
+        "pos": 0.019,
+        "neu": 0.832,
+        "neg": 0.149,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Trump to host G20 in Florida on Monday",
+      "summary": "US President Donald Trump is hosting this year’s G20 summit at his own golf resort in Florida, with world leaders arriving in Miami this Sunday. Trump says Russian President Vladimir Putin will take part via video link, while Ukraine has not been invited. The summit comes after a major midterm defeat for Trump’s party, with the US president seeking to reaffirm his influence on the international stage. Trade is also high on the agenda: Trump is expected to sign a deal with Vietnam and hold a dinner meeting with Chinese President Xi Jinping, although no major announcements are expected. Ophelie ",
+      "published": "Sun, 13 Dec 2026 13:39:19 GMT",
+      "link": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president",
+        "party",
+        "summit"
+      ],
+      "sentiment": {
+        "compound": -0.417,
+        "pos": 0.024,
+        "neu": 0.928,
+        "neg": 0.048,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Japan's Royal succession debate",
+      "summary": "Japan’s imperial family is facing a succession crisis as its number of eligible heirs continues to dwindle, fuelling debate over the future of one of the world’s oldest hereditary monarchies. The country’s long-standing male-only succession rules have come under renewed scrutiny after Prime Minister Sanae Takaichi pushed through new measures this summer to preserve the system, ruling out popular Princess Aiko as a potential successor and sparking protests. Caitlin Brown reports.",
+      "published": "Sun, 13 Dec 2026 13:38:22 GMT",
+      "link": "https://www.france24.com/en/japan-s-royal-succession-debate",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "protest",
+        "protests"
+      ],
+      "sentiment": {
+        "compound": 0.34,
+        "pos": 0.135,
+        "neu": 0.794,
+        "neg": 0.071,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "New Israel FM vows to restore diplomatic relations and address Palestinian suffering",
+      "summary": "Israel's new Foreign Minister Yair Lapid pledged Sunday to address his country's “catastrophic” handling of diplomacy, with the goal of restoring Israel's image abroad. The new top diplomat also denounced attacks against Palestinians in the occupied West Bank and called current living conditions in Gaza \"a tragedy\".",
+      "published": "Sun, 13 Dec 2026 12:47:26 GMT",
+      "link": "https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "diplomatic",
+        "diplomacy",
+        "foreign minister"
+      ],
+      "sentiment": {
+        "compound": -0.735,
+        "pos": 0.089,
+        "neu": 0.761,
+        "neg": 0.149,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "2024 pagers explosives victims turn to theatre",
+      "summary": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wounded in the blasts. In September 2024, explosions involving communication devices used by Hezbollah members across Lebanon killed 39 people and injured nearly 3,000. Meanwhile, Hezbollah supporters have been protesting in Beirut for a twelfth consecutive day against the government’s decision to outlaw the group’s weapons and its commitment ",
+      "published": "Sun, 13 Dec 2026 12:32:32 GMT",
+      "link": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
+      "category": 1,
+      "military_terms": [
+        "weapon",
+        "weapons"
+      ],
+      "politics_terms": [
+        "government",
+        "protest"
+      ],
+      "sentiment": {
+        "compound": -0.727,
+        "pos": 0.115,
+        "neu": 0.716,
+        "neg": 0.169,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+      "summary": "From Hezbollah supporters blocking major roads in and around Beirut to heavy rains and floods in Ecuador, the Israeli parliament voting on a new government and a blast in Serbia that killed hundreds, FRANCE 24 looks back at some of the week’s most striking images.",
+      "published": "Sun, 13 Dec 2026 11:15:34 GMT",
+      "link": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "parliament",
+        "government",
+        "voting",
+        "protest"
+      ],
+      "sentiment": {
+        "compound": -0.511,
+        "pos": 0.084,
+        "neu": 0.784,
+        "neg": 0.132,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Indian officials capture elusive tiger after frustrating eight-day search",
+      "summary": "A 12-year-old male tiger that escaped from a rescue centre in southern India was captured on Sunday after an eight-day search that involved thermal drones, trained elephants and live animal bait, turning the elusive tiger into an internet sensation.",
+      "published": "Sun, 13 Dec 2026 10:55:14 GMT",
+      "link": "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+      "category": 1,
+      "military_terms": [
+        "drone",
+        "drones"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.103,
+        "pos": 0.063,
+        "neu": 0.881,
+        "neg": 0.056,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "French Green Party members approve alliance with far-left Mélenchon",
+      "summary": "France's Green Party members voted to back far-left politician Jean-Luc Mélenchon’s candidacy in the 2027 presidential election, the Greens announced Sunday. The result means Greens leader Marine Tondelier withdraws from the 2027 French presidential race.",
+      "published": "Sun, 13 Dec 2026 10:44:32 GMT",
+      "link": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "president",
+        "party",
+        "vote"
+      ],
+      "sentiment": {
+        "compound": 0.66,
+        "pos": 0.114,
+        "neu": 0.886,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Mélenchon and Le Pen focus on overseas territories ahead of 2027",
+      "summary": "French President Emmanuel Macron is continuing his three-day tour of France’s overseas Caribbean territories, which political opponents have dubbed an “apology tour”. He is heading to Saint Martin this Sunday, after visiting Martinique on Friday, where he acknowledged that he had failed to address the region’s problems during his two terms in office. France’s overseas territories are now emerging as a key issue in the run-up to the 2027 presidential election, with far-left candidate Jean-Luc Mélenchon also visiting the French Caribbean this weekend, while far-right leader Marine Le Pen is tour",
+      "published": "Sun, 13 Dec 2026 10:02:46 GMT",
+      "link": "https://www.france24.com/en/video/20261213-m%C3%A9lenchon-and-le-pen-focus-on-overseas-territories-ahead-of-2027",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "president",
+        "political"
+      ],
+      "sentiment": {
+        "compound": -0.718,
+        "pos": 0.0,
+        "neu": 0.943,
+        "neg": 0.057,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Watch live: French right-wing presidential hopeful Lisnard kicks off key campaign rally",
+      "summary": "David Lisnard, the mayor of Cannes shaking up the 2027 French presidential race, holds his first major campaign rally in Lyon Sunday. The right-wing candidate has emerged as a significant contender in an election race marked by bitter divisions between supporters of far-right frontrunner Marine Le Pen and the hard-left's Jean-Luc Mélenchon.",
+      "published": "Sun, 13 Dec 2026 07:26:01 GMT",
+      "link": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "election",
+        "president",
+        "campaign"
+      ],
+      "sentiment": {
+        "compound": 0.612,
+        "pos": 0.132,
+        "neu": 0.806,
+        "neg": 0.062,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+      "summary": "Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday night while Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanted \"theft\" and \"Death to Arabs\". Anti-Eisenkot protesters clashed with police, who made 16 arrests following violent incidents.",
+      "published": "Sun, 13 Dec 2026 06:43:19 GMT",
+      "link": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
+      "category": 1,
+      "military_terms": [
+        "hostage"
+      ],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "protest"
+      ],
+      "sentiment": {
+        "compound": -0.052,
+        "pos": 0.159,
+        "neu": 0.679,
+        "neg": 0.162,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "France 24",
+      "title": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+      "summary": "World leaders, including French President Emmanuel Macron, arrive in Miami on Sunday for a G20 summit hosted by US President Donald Trump. The agenda will be dominated by the fallout of the Ukraine and Iran wars, but notably Ukraine's Volodymyr Zelensky has not been invited. Russia's Putin will attend \"through Zoom\", while China's Xi has a \"small bilateral dinner\" scheduled with the US leader.",
+      "published": "Sun, 13 Dec 2026 01:31:30 GMT",
+      "link": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "president",
+        "summit"
+      ],
+      "sentiment": {
+        "compound": -0.44,
+        "pos": 0.0,
+        "neu": 0.951,
+        "neg": 0.049,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Sky News World",
+      "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+      "summary": "Doctors delivered a baby by emergency caesarean at a Gaza hospital overnight after his parents were killed in an Israeli airstrike.",
+      "published": "Sun, 13 Dec 2026 02:13:00 +0000",
+      "link": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+      "category": 1,
+      "military_terms": [
+        "airstrike"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.856,
+        "pos": 0.071,
+        "neu": 0.67,
+        "neg": 0.259,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Sky News World",
+      "title": "Passport hack has 'implications for British security', Andy Burnham says",
+      "summary": "The UK government has said it is \"urgently investigating\" claims by a security researcher that he accessed the passport details of several high-profile figures, including the Duke and Duchess of Sussex.",
+      "published": "Fri, 11 Dec 2026 04:06:00 +0000",
+      "link": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government"
+      ],
+      "sentiment": {
+        "compound": 0.586,
+        "pos": 0.11,
+        "neu": 0.89,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Sky News World",
+      "title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
+      "summary": "Nvidia has cut the annual base salary of its reinstated CEO Jensen Huang to $1 (77p) - with the company warning it could face large penalties for potential breaches of US export laws.",
+      "published": "Thu, 10 Dec 2026 02:04:00 +0000",
+      "link": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.691,
+        "pos": 0.0,
+        "neu": 0.847,
+        "neg": 0.153,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Sky News World",
+      "title": "British troops dig trenches on Estonia's border to counter possible Russian attacks",
+      "summary": "British troops are digging trenches along Estonia's border with Russia that would be used to slow a Russian attack in the event of war, the Estonian defence minister has said.",
+      "published": "Tue, 08 Dec 2026 17:26:00 +0000",
+      "link": "https://news.sky.com/story/uk-troops-dig-trenches-on-estonias-border-to-counter-possible-russian-attacks-13621621",
+      "category": 1,
+      "military_terms": [
+        "troops",
+        "war"
+      ],
+      "politics_terms": [
+        "minister",
+        "defence minister"
+      ],
+      "sentiment": {
+        "compound": -0.859,
+        "pos": 0.028,
+        "neu": 0.771,
+        "neg": 0.201,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Sky News World",
+      "title": "Iran government shutdown over 'gas shortage and flu outbreak'",
+      "summary": "Iran closed all its government buildings and schools over what officials said was due to a flu outbreak and heating gas shortages.",
+      "published": "Wed, 09 Dec 2026 08:58:00 +0000",
+      "link": "https://news.sky.com/story/iran-government-and-schools-shutdown-over-gas-shortage-and-flu-outbreak-13621810",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government"
+      ],
+      "sentiment": {
+        "compound": -0.778,
+        "pos": 0.0,
+        "neu": 0.754,
+        "neg": 0.246,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+      "summary": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
+      "published": "Sat, 12 Dec 2026 15:18:37 -0500",
+      "link": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+      "category": 1,
+      "military_terms": [
+        "war",
+        "ceasefire"
+      ],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": -0.202,
+        "pos": 0.112,
+        "neu": 0.759,
+        "neg": 0.129,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Russian car bomb attack kills civilians, military leaders in Ukraine",
+      "summary": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speaking with Russia's Vladimir Putin.",
+      "published": "Sat, 12 Dec 2026 09:17:00 -0500",
+      "link": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
+      "category": 1,
+      "military_terms": [
+        "military",
+        "bombing"
+      ],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": -0.896,
+        "pos": 0.102,
+        "neu": 0.623,
+        "neg": 0.275,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Ukrainian general among 4 killed in Kyiv car bombing",
+      "summary": "A Ukrainian general was among four people killed in a car bomb attack in Kyiv on Friday. Aidan Stretch has more.",
+      "published": "Fri, 11 Dec 2026 20:10:06 -0500",
+      "link": "https://www.cbsnews.com/video/ukrainian-general-among-4-killed-in-kyiv-car-bombing/",
+      "category": 1,
+      "military_terms": [
+        "bombing"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.946,
+        "pos": 0.0,
+        "neu": 0.63,
+        "neg": 0.37,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "12/11: The Takeout with Major Garrett",
+      "summary": "Gunman kills one in shooting at Milwaukee Islamic center; Congress works to prevent a government shutdown.",
+      "published": "Fri, 11 Dec 2026 17:00:00 -0500",
+      "link": "https://www.cbsnews.com/video/121126-the-takeout-with-major-garrett/",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government",
+        "congress"
+      ],
+      "sentiment": {
+        "compound": -0.567,
+        "pos": 0.044,
+        "neu": 0.804,
+        "neg": 0.151,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Trump says Putin agreed to holiday ceasefire with Ukraine",
+      "summary": "President Trump said Friday that Russian President Vladimir Putin agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas.",
+      "published": "Fri, 11 Dec 2026 15:41:35 -0500",
+      "link": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+      "category": 1,
+      "military_terms": [
+        "ceasefire"
+      ],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": 0.71,
+        "pos": 0.192,
+        "neu": 0.808,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "U.S. military destroys alleged \"narco sub,\" killing 2 people",
+      "summary": "The strike was the second one this week on an alleged trafficking vessel after SOCOM sank a ship in the Caribbean​ on Sunday.",
+      "published": "Fri, 11 Dec 2026 12:48:20 -0500",
+      "link": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.859,
+        "pos": 0.0,
+        "neu": 0.753,
+        "neg": 0.247,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "New Israeli leader likely to visit D.C. quickly, U.S. envoy says",
+      "summary": "New Prime Minister Gadi Eisenkot will likely visit the White House in \"a matter of weeks,\" U.S. Ambassador to Israel Mike Huckabee tells CBS News.",
+      "published": "Fri, 11 Dec 2026 10:15:00 -0500",
+      "link": "https://www.cbsnews.com/news/israel-gadi-eisenkot-visit-us-trump-soon-huckabee-cbs-interview/",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "envoy",
+        "ambassador"
+      ],
+      "sentiment": {
+        "compound": 0.026,
+        "pos": 0.03,
+        "neu": 0.97,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Trump predicts Israeli foreign relations to improve under Eisenkot",
+      "summary": "President Trump says \"it was time\" for Netanyahu to go, and he predicts Israel will have \"much better\" relations with the world under new Prime Minister Gadi Eisenkot.",
+      "published": "Fri, 11 Dec 2026 10:14:46 -0500",
+      "link": "https://www.cbsnews.com/news/trump-netanyahu-israel-foreign-relations-eisenkot/",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "president",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.7,
+        "pos": 0.142,
+        "neu": 0.858,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "A new era for Israel after Netanyahu ousted as prime minister",
+      "summary": "Gadi Eisenkot pledged to heal Israel after becoming the country's new prime minister, ousting longtime leader Benjamin Netanyahu. Trevor Phillips reports.",
+      "published": "Fri, 11 Dec 2026 09:41:02 -0500",
+      "link": "https://www.cbsnews.com/video/a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister/",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Gazans express faint hope for Israel's post-Netanyahu era",
+      "summary": "Gazans told CBS News they have a glimmer of hope for the future of the enclave with Gadi Eisenkot replacing Benjamin Netanyahu as Israel's prime minister.",
+      "published": "Thu, 10 Dec 2026 15:30:00 -0500",
+      "link": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.7,
+        "pos": 0.153,
+        "neu": 0.847,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Gazans face grim winter as tents flood, Trump's peace plan stalls",
+      "summary": "As President Trump's Gaza peace plan languishes, more than 1 million Palestinians remain stuck in dire conditions as tent camps flood.",
+      "published": "Fri, 04 Dec 2026 09:55:00 -0500",
+      "link": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": -0.178,
+        "pos": 0.164,
+        "neu": 0.632,
+        "neg": 0.204,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Troops say Army ignored request for more medical support before deadly attack",
+      "summary": "Survivors say they'd asked for more medical support before the Iranian drone strike that killed six U.S. soldiers at their command post in Kuwait in the war's first 24 hours.",
+      "published": "Tue, 19 May 2026 08:16:00 -0400",
+      "link": "https://www.cbsnews.com/news/troops-army-medical-support-iran-kuwait-attack/",
+      "category": 1,
+      "military_terms": [
+        "army",
+        "troops",
+        "soldier",
+        "soldiers",
+        "drone",
+        "drone strike",
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.664,
+        "pos": 0.112,
+        "neu": 0.675,
+        "neg": 0.214,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Democratic senators launch investigation into Kuwait strike that killed U.S. troops",
+      "summary": "Surviving troops disputed Pentagon's account of the attack on the command post in Kuwait, saying the unit \"was unprepared\" to defend itself.",
+      "published": "Mon, 27 Apr 2026 16:18:00 -0400",
+      "link": "https://www.cbsnews.com/news/democratic-senators-launch-investigation-kuwait-strike-killed-u-s-troops/",
+      "category": 1,
+      "military_terms": [
+        "troops"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.852,
+        "pos": 0.053,
+        "neu": 0.671,
+        "neg": 0.276,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "U.S. soldier who survived Kuwait strike says unit was \"unprepared\"",
+      "summary": "CBS News exclusively spoke with a member of the Army's 103rd Sustainment Command, which is based in Iowa. The soldier survived an Iranian drone strike that killed six others and said their unit was \"unprepared\" to defend itself. Jonah Kaplan has more.",
+      "published": "Thu, 09 Apr 2026 19:41:02 -0400",
+      "link": "https://www.cbsnews.com/video/us-soldier-who-survived-kuwait-strike-says-unit-was-unprepared/",
+      "category": 1,
+      "military_terms": [
+        "army",
+        "soldier",
+        "drone",
+        "drone strike"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.026,
+        "pos": 0.108,
+        "neu": 0.769,
+        "neg": 0.123,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "Premature babies who escaped Gaza war finally reunited with families",
+      "summary": "Palestinian parents separated from their premature newborns by the war in Gaza finally get to meet their children for the first time.",
+      "published": "Tue, 31 Mar 2026 12:25:00 -0400",
+      "link": "https://www.cbsnews.com/news/gaza-premature-babies-al-shifa-hospital-reunited-families-after-2-years/",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.832,
+        "pos": 0.0,
+        "neu": 0.794,
+        "neg": 0.206,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "CBS World",
+      "title": "What we know about U.S. service members killed in Iran war",
+      "summary": "Since the start of the Iran war, 13 American service members have been killed.",
+      "published": "Sat, 14 Mar 2026 22:47:00 -0400",
+      "link": "https://www.cbsnews.com/news/us-service-members-killed-iran-war-what-we-know/",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": -0.957,
+        "pos": 0.0,
+        "neu": 0.556,
+        "neg": 0.444,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
+      "summary": "Ukrainian President Volodymyr Zelenskyy is a notable absentee from the invite list, with Trump telling reporters on Saturday that the Ukrainian leader \"is not a member of the G20.\"",
+      "published": "Sun, 13 Dec 2026 15:41:47 +0100",
+      "link": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president",
+        "summit"
+      ],
+      "sentiment": {
+        "compound": -0.612,
+        "pos": 0.033,
+        "neu": 0.83,
+        "neg": 0.137,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "US: Killing of Chinese chef sparks nationwide protests",
+      "summary": "Across the United States, thousands of people took part in marches and vigils on Saturday 12 December 2026 to honour Liang Jiecai, a 42-year-old Chinese immigrant who died following an assault in the New York subway.",
+      "published": "Sun, 13 Dec 2026 14:49:35 +0100",
+      "link": "https://www.euronews.com/video/2026/12/13/us-killing-of-chinese-chef-sparks-nationwide-protests",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "protest",
+        "protests"
+      ],
+      "sentiment": {
+        "compound": -0.802,
+        "pos": 0.112,
+        "neu": 0.653,
+        "neg": 0.235,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "“Shift” in nature of economic cooperation with US, says Azerbaijan, as deals signed ahead of G20",
+      "summary": "Azerbaijan and the US sign new energy and technology deals over the weekend ahead of the G20 summit, which officially starts on Monday 14 December. This shows a “shift in the nature of economic cooperation” between the two countries says Azerbaijan’s Economy Minister.",
+      "published": "Sun, 13 Dec 2026 13:08:59 +0100",
+      "link": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "summit"
+      ],
+      "sentiment": {
+        "compound": 0.273,
+        "pos": 0.035,
+        "neu": 0.965,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 13th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Sun, 13 Dec 2026 12:00:15 +0100",
+      "link": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-midday",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Trump confident Putin will 'stop' escalating Ukraine war",
+      "summary": "Trump also announced that Putin would be joining the upcoming G20 leaders’ summit in Miami via Zoom.",
+      "published": "Sun, 13 Dec 2026 10:04:24 +0100",
+      "link": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "summit"
+      ],
+      "sentiment": {
+        "compound": -0.44,
+        "pos": 0.102,
+        "neu": 0.703,
+        "neg": 0.195,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Rallies for and against Israel's new government sweep Tel Aviv",
+      "summary": "Police deployed water cannons and stun grenades in a bid to disperse protesters. Four officers were injured and 16 people were arrested as the rallies unfolded, police said.",
+      "published": "Sun, 13 Dec 2026 09:07:57 +0100",
+      "link": "https://www.euronews.com/2026/12/13/rallies-for-and-against-israels-new-government-sweep-tel-aviv",
+      "category": 1,
+      "military_terms": [
+        "deployed"
+      ],
+      "politics_terms": [
+        "government",
+        "protest"
+      ],
+      "sentiment": {
+        "compound": -0.772,
+        "pos": 0.0,
+        "neu": 0.82,
+        "neg": 0.18,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 13th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Sun, 13 Dec 2026 07:00:32 +0100",
+      "link": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-morning",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
+      "summary": "Kazakhstan will participate in the G20 Leaders’ Summit for the first time in Miami. Representing it, at the invitation by the US President Donald Trump, will be the head of state, President Kassym-Jomart Tokayev.",
+      "published": "Sat, 12 Dec 2026 20:08:26 +0100",
+      "link": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "president",
+        "summit"
+      ],
+      "sentiment": {
+        "compound": 0.784,
+        "pos": 0.144,
+        "neu": 0.856,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 12th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Sat, 12 Dec 2026 18:00:26 +0100",
+      "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+      "summary": "Thousands took to the streets of Rome and Berlin, protesting against Giorgia Meloni's government in Italy and the election of Germany's first far-right state premier since the second world war.",
+      "published": "Sat, 12 Dec 2026 17:09:08 +0100",
+      "link": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "election",
+        "government",
+        "protest",
+        "protests"
+      ],
+      "sentiment": {
+        "compound": -0.823,
+        "pos": 0.0,
+        "neu": 0.823,
+        "neg": 0.177,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
+      "summary": "Catalan independence leader Carles Puigdemont returned to Barcelona on Saturday 12 December 2026, nine years after fleeing the country following Catalonia's failed bid for independence. The former Catalan president renewed his call for independence during an address to the regional parliament.",
+      "published": "Sat, 12 Dec 2026 15:57:34 +0100",
+      "link": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "parliament",
+        "president"
+      ],
+      "sentiment": {
+        "compound": -0.511,
+        "pos": 0.0,
+        "neu": 0.939,
+        "neg": 0.061,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Macron's farewell tour and Mélenchon's campaign trail collide in Martinique",
+      "summary": "Asked on the tarmac at Fort-de-France's Aimé Césaire airport on Friday evening whether the two might meet, Macron replied: \"I have always greeted Mr Mélenchon when I have met him, and he has greeted me too.\"",
+      "published": "Sat, 12 Dec 2026 15:22:17 +0100",
+      "link": "https://www.euronews.com/2026/12/12/macrons-farewell-tour-and-melenchons-campaign-trail-collide-in-martinique",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "campaign"
+      ],
+      "sentiment": {
+        "compound": 0.44,
+        "pos": 0.087,
+        "neu": 0.887,
+        "neg": 0.027,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 12th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Sat, 12 Dec 2026 12:00:15 +0100",
+      "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-midday",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Puigdemont returns to Barcelona a free man as Catalan independence movement loses momentum",
+      "summary": "His return became possible after the judge who had long sought his extradition withdrew the arrest warrant, and Spain's Supreme Court granted him amnesty in November.",
+      "published": "Sat, 12 Dec 2026 09:31:25 +0100",
+      "link": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.637,
+        "pos": 0.187,
+        "neu": 0.714,
+        "neg": 0.099,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
+      "summary": "The prime minister in Serbia’s caretaker government, Djuro Macut, said 1,772 people have sought help for medical injuries so far. Macut has declared three days of mourning across Serbia.",
+      "published": "Sat, 12 Dec 2026 09:11:27 +0100",
+      "link": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister",
+        "government"
+      ],
+      "sentiment": {
+        "compound": -0.826,
+        "pos": 0.054,
+        "neu": 0.739,
+        "neg": 0.207,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new government",
+      "summary": "References to this heritage do not imply that these figures identify as Arab or that their political views are linked to their families’ countries of origin. They refer solely to ancestral ties to Jewish communities that lived in the region before emigrating to Israel.",
+      "published": "Sat, 12 Dec 2026 08:02:36 +0100",
+      "link": "https://www.euronews.com/2026/12/12/moroccan-tunisian-and-libyan-jewish-heritage-in-israels-new-government",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "government",
+        "political"
+      ],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 12th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Sat, 12 Dec 2026 07:00:32 +0100",
+      "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-morning",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
+      "summary": "Emmanuel Macron is touring the French Caribbean to take stock of his presidency, while Jean-Luc Mélenchon and Marine Le Pen court potentially decisive overseas voters ahead of 2027: Mélenchon in Martinique and Guadeloupe, Le Pen in the Indian Ocean.",
+      "published": "Fri, 11 Dec 2026 22:14:40 +0100",
+      "link": "https://www.euronews.com/2026/12/11/macron-embarks-on-farewell-tour-as-melenchon-and-le-pen-vie-for-overseas-votes",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "vote",
+        "votes"
+      ],
+      "sentiment": {
+        "compound": 0.226,
+        "pos": 0.035,
+        "neu": 0.965,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+      "summary": "A two-month-old greater one-horned rhinoceros calf has made his public debut at Chester Zoo on Friday 11 December 2026, two months after his birth. Visitors are being invited to help choose a name for the rare new arrival. A public vote will choose his name.",
+      "published": "Fri, 11 Dec 2026 18:17:28 +0100",
+      "link": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "vote"
+      ],
+      "sentiment": {
+        "compound": 0.686,
+        "pos": 0.103,
+        "neu": 0.864,
+        "neg": 0.033,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "US military kills two in Pacific strike on suspected drug boat",
+      "summary": "The death toll from the Trump administration’s campaign against suspected drug traffickers in Latin American waters has reached at least 250, amid mounting scrutiny over the legality and effectiveness of the strikes.",
+      "published": "Fri, 11 Dec 2026 18:14:46 +0100",
+      "link": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat",
+      "category": 1,
+      "military_terms": [
+        "military",
+        "strike on"
+      ],
+      "politics_terms": [
+        "campaign"
+      ],
+      "sentiment": {
+        "compound": -0.915,
+        "pos": 0.027,
+        "neu": 0.684,
+        "neg": 0.289,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 11th, 2026 – Evening",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 11th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Fri, 11 Dec 2026 18:00:26 +0100",
+      "link": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-evening",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "UK plays down Chinese claim of closer military ties",
+      "summary": "The talks are a long-running channel between the two armed forces, and they came three weeks after Beijing's defence minister made the first such visit to London in 26 years.",
+      "published": "Fri, 11 Dec 2026 17:21:05 +0100",
+      "link": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk",
+      "category": 1,
+      "military_terms": [
+        "military"
+      ],
+      "politics_terms": [
+        "minister",
+        "defence minister"
+      ],
+      "sentiment": {
+        "compound": 0.34,
+        "pos": 0.084,
+        "neu": 0.916,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+      "summary": "Israel’s new Prime Minister Gadi Eisenkot has promised to lead the country in a new direction after narrowly defeating Benjamin Netanyahu in a parliamentary vote. However, the former army general acknowledged that Israel remains deeply divided and that political change may take time.",
+      "published": "Fri, 11 Dec 2026 17:17:59 +0100",
+      "link": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power",
+      "category": 1,
+      "military_terms": [
+        "army"
+      ],
+      "politics_terms": [
+        "parliament",
+        "minister",
+        "prime minister",
+        "vote",
+        "political"
+      ],
+      "sentiment": {
+        "compound": 0.44,
+        "pos": 0.087,
+        "neu": 0.872,
+        "neg": 0.041,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
+      "summary": "The French Navy intercepted a vessel without a flag in the Atlantic Ocean and seized 7,012 kilograms of cocaine.",
+      "published": "Fri, 11 Dec 2026 14:31:08 +0100",
+      "link": "https://www.euronews.com/2026/12/11/french-navy-seizes-more-than-seven-tonnes-of-cocaine-in-atlantic-interception",
+      "category": 1,
+      "military_terms": [
+        "navy"
+      ],
+      "politics_terms": [],
+      "sentiment": {
+        "compound": 0.0,
+        "pos": 0.0,
+        "neu": 1.0,
+        "neg": 0.0,
+        "label": "neutral"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Barrot presses China on EU trade deficit during Beijing visit",
+      "summary": "AI rules, the war in Ukraine and a film about de Gaulle were also on the French foreign minister's agenda, as European leaders made a string of trips to China this week.",
+      "published": "Fri, 11 Dec 2026 13:36:20 +0100",
+      "link": "https://www.euronews.com/2026/12/11/barrot-presses-china-on-eu-trade-deficit-during-beijing-visit",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "minister",
+        "foreign minister"
+      ],
+      "sentiment": {
+        "compound": -0.765,
+        "pos": 0.0,
+        "neu": 0.858,
+        "neg": 0.142,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 11th, 2026 – Midday",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 11th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Fri, 11 Dec 2026 12:00:15 +0100",
+      "link": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-midday",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
+      "summary": "Russia had lodged a protest at the Japanese embassy in Moscow on Monday over the planned installation.",
+      "published": "Fri, 11 Dec 2026 10:58:26 +0100",
+      "link": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+      "category": 1,
+      "military_terms": [
+        "missile",
+        "missiles"
+      ],
+      "politics_terms": [
+        "protest"
+      ],
+      "sentiment": {
+        "compound": -0.25,
+        "pos": 0.0,
+        "neu": 0.931,
+        "neg": 0.069,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "'We can breathe': Israelis celebrate in Tel Aviv as Eisenkot sworn in as prime minister",
+      "summary": "Hundreds of Israelis gathered in Tel Aviv to celebrate as former general Gadi Eisenkot was sworn in as the country's new prime minister. Activists and demonstrators welcomed the end of Benjamin Netanyahu's time in office, expressing hopes for accountability over the October 7 attacks.",
+      "published": "Fri, 11 Dec 2026 10:00:17 +0100",
+      "link": "https://www.euronews.com/2026/12/11/we-can-breathe-israelis-celebrate-in-tel-aviv-as-eisenkot-sworn-in-as-prime-minister",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.866,
+        "pos": 0.181,
+        "neu": 0.777,
+        "neg": 0.042,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Israel: Champagne, dancing and flares as Tel Aviv celebrates Netanyahu's exit",
+      "summary": "Hundreds of Israelis took to the streets of Tel Aviv on Thursday evening to celebrate Gadi Eisenkot's swearing-in as prime minister, bringing Benjamin Netanyahu's latest four-year tenure to an end.",
+      "published": "Fri, 11 Dec 2026 08:04:07 +0100",
+      "link": "https://www.euronews.com/video/2026/12/11/israel-champagne-dancing-and-flares-as-tel-aviv-celebrates-netanyahus-exit",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "minister",
+        "prime minister"
+      ],
+      "sentiment": {
+        "compound": 0.863,
+        "pos": 0.202,
+        "neu": 0.798,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Latest news bulletin | December 11th, 2026 – Morning",
+      "summary": "Catch up with the most important stories from around Europe and beyond this December 11th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "Fri, 11 Dec 2026 07:00:32 +0100",
+      "link": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-morning",
+      "category": 0,
+      "military_terms": [],
+      "politics_terms": [
+        "politics"
+      ],
+      "sentiment": {
+        "compound": 0.598,
+        "pos": 0.126,
+        "neu": 0.874,
+        "neg": 0.0,
+        "label": "positive"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+      "summary": "Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities.",
+      "published": "Thu, 10 Dec 2026 21:11:18 +0100",
+      "link": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference",
+      "category": 1,
+      "military_terms": [
+        "military",
+        "war"
+      ],
+      "politics_terms": [
+        "president"
+      ],
+      "sentiment": {
+        "compound": -0.758,
+        "pos": 0.05,
+        "neu": 0.759,
+        "neg": 0.191,
+        "label": "negative"
+      }
+    },
+    {
+      "source": "Euronews",
+      "title": "Russian and Iranian wars are connected and 2027 may be even 'more dangerous,' Estonian FM tells Euronews",
+      "summary": "Estonia's foreign minister joined European leaders to participate in the Doha Forum and engage with their counterparts in the Gulf for a reinforced partnership, as with no end in sight for the Iranian and Russian wars, 2027 could be an even \"more dangerous\" year for the world.",
+      "published": "Thu, 10 Dec 2026 18:58:39 +0100",
+      "link": "https://www.euronews.com/2026/12/10/russian-and-iranian-wars-are-connected-and-2027-may-be-even-more-dangerous-estonian-fm-tel",
+      "category": 1,
+      "military_terms": [
+        "war"
+      ],
+      "politics_terms": [
+        "minister",
+        "foreign minister"
+      ],
+      "sentiment": {
+        "compound": -0.93,
+        "pos": 0.031,
+        "neu": 0.757,
+        "neg": 0.211,
+        "label": "negative"
+      }
+    }
+  ]
+}
