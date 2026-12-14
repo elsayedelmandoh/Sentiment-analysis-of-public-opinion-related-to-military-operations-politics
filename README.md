@@ -2,7 +2,7 @@
 
 The ITC 2023 proposal for a system that sorts social media posts into two categories, politics without military operations and politics with them, and scores the sentiment of each to surface public opinion. This repository holds the proposal and a working version of the pipeline over public news headlines.
 
-The proposal is a team submission: Elsayed Mohamed Elsayed Elmandoh, AbdElrahman Amer Hussien Amer Bishr, AI Engineer, and Norhan Farid Elsabahy Youssef Elnady, students in the Faculty of Artificial Intelligence at the Egyptian Russian University - [LinkedIn](https://www.linkedin.com/in/norhan-elnady-4a446122a/), with Prof. Dr. Saeed Hassan Ibrahim Saeed as advisor. The pipeline built here is Elsayed's own; it is not the team's work and does not publish it.
+The proposal is a team submission: Elsayed Elmandoh, NLP/LLM Engineer; AbdElrahman Amer Hussien Amer Bishr, AI Engineer; Norhan Farid Elsabahy Youssef Elnady, AI student at the Egyptian Russian University; with Prof. Dr. Saeed Hassan Ibrahim Saeed as advisor. The pipeline built here is Elsayed's own; it is not the team's work and does not publish it.
 
 ## What runs now
 
